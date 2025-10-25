@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBA at VIT Business School</title>
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            color: #fff;
+            background-color: #f5f5f5;
+            overflow-x: hidden;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            height: 85vh;
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            color: #fff;
+        }
+
+        /* Hero background image */
+       .hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: 0;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Navigation */
+        nav {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 2;
+        }
+
+        nav .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #fff;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li {
+            cursor: pointer;
+            font-size: 16px;
+            color: #f1f1f1;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li:hover {
+            color: #ffcc00;
+        }
+
+        /* HERO CONTENT */
+        .hero-content {
+            position: absolute;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+        .hero-content h1,
+.hero-content p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+
+        .cta-btn {
+            padding: 12px 28px;
+            background: #ffcc00;
+            color: #000;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        /* QUICK LINKS */
+        .quick-links {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            z-index: 2;
+        }
+
+        .quick-links button {
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            backdrop-filter: blur(3px);
+            transition: all 0.3s ease;
+        }
+
+        .quick-links button:hover {
+            background: #ffcc00;
+            color: #000;
+        }
+
+        /* RANKINGS SECTION */
+        .rankings {
+            padding: 60px 30px;
+            text-align: center;
+            background: #f7f8fc;
+            color: #000;
+        }
+
+        .rankings h2 {
+            font-size: 28px;
+            color: #222;
+            margin-bottom: 40px;
+        }
+
+        .ranking-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .ranking-cards .card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 220px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .ranking-cards .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        .ranking-cards img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .ranking-cards h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .ranking-cards p {
+            color: #555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: #ddd;
+            padding: 30px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 34px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .quick-links {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body> <!-- HERO SECTION -->
+    <section class="hero"> <img src="img/vit_hero.png" alt="MBA at VIT Business School" class="hero-bg">
+        <nav>
+            <div class="logo">VIT Business School</div>
+            <ul>
+                <li>About</li>
+                <li>Programmes</li>
+                <li>Research</li>
+                <li>People</li>
+                <li>Infrastructure</li>
+                <li>Careers</li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>MBA at VIT Business School</h1>
+            <p>Empowering Future Leaders with Innovation and Integrity</p> <button class="cta-btn">Apply Now</button>
+        </div>
+        <div class="quick-links"> <button>Life at VITBS</button> <button>Admissions</button> <button>Placement</button>
+            <button>Alumni</button> <button>Events</button> </div>
+    </section> <!-- RANKINGS SECTION -->
+    <section class="rankings">
+        <h2>Global & National Rankings</h2>
+        <div class="ranking-cards">
+            <div class="card"> <img src="img/1.png" alt="NIRF Ranking">
+                <h3>NIRF 2024</h3>
+                <p>10th University<br>13th Research<br>19th Overall</p>
+            </div>
+            <div class="card"> <img src="img/2.png" alt="THE Ranking">
+                <h3>THE Impact Ranking</h3>
+                <p>501–600 Global<br>601–800 University</p>
+            </div>
+            <div class="card"> <img src="img/3.png" alt="Shanghai Ranking">
+                <h3>Shanghai Ranking</h3>
+                <p>501–600 World<br>2nd in India</p>
+            </div>
+            <div class="card"> <img src="img/4.png" alt="QS Ranking">
+                <h3>QS Ranking</h3>
+                <p>551–600 Global</p>
+            </div>
+        </div>
+    </section> <!-- FOOTER -->
+    <footer> © 2025 Course Connect | Paras Patil | All Rights Reserved </footer>
+</body>
+
+</html>
